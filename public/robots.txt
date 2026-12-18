@@ -1,0 +1,10 @@
+# robots.txt for Lewis Mugo Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lking.co.ke/sitemap.xml
+
+# Disallow private/admin paths (none in this static site)
+Disallow: /_next/
+Disallow: /api/
